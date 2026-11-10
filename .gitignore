@@ -1,0 +1,7 @@
+data/raw/
+.env
+.venv/
+__pycache__/
+node_modules/
+.next/
+.DS_Store
