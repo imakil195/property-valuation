@@ -1,0 +1,83 @@
+{
+  "dataset": {
+    "raw_records": 4905,
+    "duplicates_removed": 60,
+    "outliers_removed": 72,
+    "clean_records": 4773,
+    "iqr_filtered": 27
+  },
+  "train_samples": 3818,
+  "test_samples": 955,
+  "baseline_avm": {
+    "mape_pct": 11.57,
+    "mdape_pct": 9.38,
+    "r2": 0.9055,
+    "rmse_lakhs": 24.64,
+    "median_ae_lakhs": 14.39,
+    "within_10_pct": 52.1,
+    "within_15_pct": 71.1
+  },
+  "lightgbm_avm": {
+    "mape_pct": 3.48,
+    "mdape_pct": 2.97,
+    "r2": 0.9905,
+    "rmse_lakhs": 7.8,
+    "median_ae_lakhs": 4.12,
+    "within_10_pct": 97.4,
+    "within_15_pct": 99.8
+  },
+  "mape_reduction_pct": 69.9,
+  "p10_p90_coverage_pct": 66.7,
+  "top_features": [
+    {
+      "feature": "age_years",
+      "label": "Property Age (Years)",
+      "importance_pct": 16.57
+    },
+    {
+      "feature": "metro_dist_km",
+      "label": "Distance to Namma Metro",
+      "importance_pct": 9.12
+    },
+    {
+      "feature": "cbd_dist_km",
+      "label": "Distance to City Centre (CBD)",
+      "importance_pct": 8.68
+    },
+    {
+      "feature": "area_sqft",
+      "label": "Built-up Area (sq.ft)",
+      "importance_pct": 7.81
+    },
+    {
+      "feature": "sqft_per_bhk",
+      "label": "Room Spatiousness (sq.ft/BHK)",
+      "importance_pct": 7.67
+    },
+    {
+      "feature": "livability_index",
+      "label": "Geo-Spatial Livability Index",
+      "importance_pct": 6.58
+    },
+    {
+      "feature": "builder_tier_code",
+      "label": "Builder Grade / Tier",
+      "importance_pct": 5.57
+    },
+    {
+      "feature": "floor_ratio",
+      "label": "Relative Floor Height",
+      "importance_pct": 4.94
+    },
+    {
+      "feature": "circle_rate_psf",
+      "label": "Govt Circle Rate (IGR/Kaveri)",
+      "importance_pct": 4.58
+    },
+    {
+      "feature": "property_type_code",
+      "label": "Property Sub-Type",
+      "importance_pct": 4.42
+    }
+  ]
+}
